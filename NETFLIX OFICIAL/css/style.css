@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+p{
+    font-family: "Raleway", sans-serif;
+}
+
+/* estilos para el encabezo */
+
+header {
+    background-color: #000000;
+    color: #f5f0e8;
+    padding: 50px 40px; /* 1er argumento sup/inf 2do argumento izq/der */
+}
+
+h1 {
+    color: #E50914;
+    font-size: 4rem;
+    margin-bottom: 12px;
+    font-family: "Oswald";
+}
+
+header p {
+    font-family: "Roboto";
+    font-size: 1rem;
+    color: #FFFFFF;
+}
+
+/* estilos para el contenido principal */
+
+main{
+    background-color: #E50914;
+    padding: 10px 40px;
+}
+
+h4{
+    font-family: "Roboto";
+    font-size: large;
+    margin-bottom: 12px;
+    margin-top: 30px;
+    color: #000000;
+}
+
+main p{
+    font-size: medium;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.seccion-negra{
+    margin: 20;
+    background-color: #000000;
+    padding: 10px 10px;
+}
+
+.seccion-negra h4{
+    display: block;
+color: #F5C518;
+font-size: large;
+}
+
+.seccion-negra p{
+    font-size: small;
+    display: block;
+}
+
+h6{
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+font-size: 300px;
+}
+
+a{
+    color: #c84b2f;
+}
+
+/* estilos para el pie */
+footer{
+    background-color: #1a1a1a;
+    color: #959595;
+    text-align: center;
+    padding: 30px 40px;
+    font-size: 0.8rem;
+}
